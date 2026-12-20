@@ -1,0 +1,22 @@
+[project]
+name = "vocabulary-learning-agent-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Mehdi", email = "mosayebimehdi13782000@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "gradio>=6.34.0",
+    "ipykernel>=7.4.0",
+    "openai>=3.74.1",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+vocabulary-learning-agent-project = "vocabulary_learning_agent_project:main"
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
