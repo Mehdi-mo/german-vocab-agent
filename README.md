@@ -73,4 +73,11 @@ uv run app.py
 Gradio prints a local URL. Open it in a browser.
 
 Your saved words go into `vocab.json`, which is gitignored — a fresh clone
-starts
+starts empty.
+
+## Next
+
+- Spaced repetition using the existing wrong-answer counter, so words you keep
+  missing come up more often
+- The harder quiz direction: show the meaning, pick the German word
+- Verb conjugation drills for the Perfekt forms already being stored
