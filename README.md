@@ -24,11 +24,10 @@ spot the odd one out.
 
 ## How it works
 
-**The model proposes, the code commits.** The agent never writes to disk. It
+**Nothing is written to disk without a click.** The agent never writes to disk. It
 calls a `propose_word` tool that holds the result in memory and returns
-"proposed"; the Save button is what actually writes the file. This is
-human-in-the-loop approval — the agent does the work, a person decides whether
-it lands.
+"proposed"; the Save button is what actually writes the file. The agent does the work and a person
+decides whether it is kept.
 
 **The quiz runs without the model.** Picking a word, choosing three other
 meanings as wrong answers, shuffling them and knowing which is right is all
@@ -44,8 +43,8 @@ that spaced repetition can be added without a migration.
 
 **Claude through the OpenAI-compatible endpoint.** The Anthropic API accepts
 OpenAI-format requests, so the standard `openai` client works by pointing
-`base_url` at Anthropic. Claude Haiku is used throughout — the task is short and
-well defined, and a larger model would cost more for no gain.
+`base_url` at Anthropic. Claude Haiku is used throughout, because the task
+is short and well defined and a larger model would cost more for no gain.
 
 ## Setup
 
@@ -72,7 +71,7 @@ uv run app.py
 
 Gradio prints a local URL. Open it in a browser.
 
-Your saved words go into `vocab.json`, which is gitignored — a fresh clone
+Your saved words go into `vocab.json`, which is gitignored, so a fresh clone
 starts empty.
 
 ## Next
