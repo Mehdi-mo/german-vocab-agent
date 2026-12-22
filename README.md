@@ -4,7 +4,7 @@ I'm learning German and kept losing new words in notes I never looked at again.
 This is a small app that takes a German word, works out the parts I actually
 need, saves it, and then quizzes me on what I've saved.
 
-Built with Claude and Gradio.
+Python and Gradio.
 
 ## Screenshots
 
