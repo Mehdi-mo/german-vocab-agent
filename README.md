@@ -6,6 +6,12 @@ need, saves it, and then quizzes me on what I've saved.
 
 Python and Gradio.
 
+Live version: https://german-vocab-agent.onrender.com
+
+It runs on a free host, so the first load takes about a minute while it wakes
+up. Words you add there last for your visit only. The version you run yourself
+keeps them in `vocab.json`.
+
 ## Screenshots
 
 ![Adding a word](screenshots/add-word.png)
@@ -81,3 +87,18 @@ Gradio prints a local URL. Open it in a browser.
 
 Saved words go into `vocab.json`. That file is gitignored, so a fresh clone
 starts empty.
+
+## Running it on a host
+
+Two environment variables change how it behaves when it isn't on my own
+machine.
+
+`PERSIST_TO_FILE=0` stops it writing to `vocab.json`, and each visitor keeps
+their own word list in their session instead. A host like Render wipes the disk
+on every restart, and without this every visitor would be writing into the same
+list.
+
+`DAILY_LIMIT` caps how many model calls the whole app makes in a day, since one
+API key pays for everyone who opens the link.
+
+It also listens on `$PORT` when the host sets one, which is what Render expects.
