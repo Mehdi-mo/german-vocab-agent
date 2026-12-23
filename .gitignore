@@ -8,6 +8,8 @@ wheels/
 
 # Virtual environments
 .venv
-.env 
+.env
 .ipynb_checkpoints/
 vocab.json
+Claude outputs/
+
